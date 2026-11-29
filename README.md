@@ -6,8 +6,6 @@
 
 ## 1. Thiết kế cú pháp cốt lõi
 
-Lumen được thiết kế để khác biệt rõ rệt so với các ngôn ngữ họ C/C++, Java hay JavaScript:
-- **KHÔNG sử dụng cặp ngoặc `{}`** cho khối lệnh (block).
 - **KHÔNG sử dụng dấu chấm phẩy `;`** để kết thúc câu lệnh (dùng xuống dòng tự nhiên).
 - **Quy tắc kết thúc khối (Block Termination)**: Lumen sử dụng tường minh từ khóa **`end`** để đóng các khối lệnh (`if`, `while`, `for`, `fn`, `try`). Cách tiếp cận này giúp mã nguồn rõ ràng, tránh các lỗi thụt đầu dòng (indentation tab vs space) và hoạt động cực kỳ mượt mà trong chế độ dòng lệnh tương tác REPL.
 
